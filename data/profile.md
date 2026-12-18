@@ -1,7 +1,7 @@
 # 👋 Hi, I'm John Ajera
 
 ![Location](https://img.shields.io/badge/Wellington%2C%20New%20Zealand-000000?style=flat-square&logo=location-dot&logoColor=white)
-![Platform Engineer](https://img.shields.io/badge/Platform%20Engineer-Earth%20Sciences%20NZ-0078D4?style=flat-square)
+![Platform Engineer](https://img.shields.io/badge/Cloud%20Engineer-Datacom-0078D4?style=flat-square)
 
 Welcome to my GitHub! I explore infrastructure, automation, and modern cloud-native tooling through modular and real-world demos.
 
